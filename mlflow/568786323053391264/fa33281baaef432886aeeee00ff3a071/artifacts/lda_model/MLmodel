@@ -1,0 +1,21 @@
+artifact_path: lda_model
+flavors:
+  python_function:
+    artifacts:
+      joblib_model:
+        path: artifacts/lda_model.joblib
+        uri: /content/Practica/modelos/lda_model.joblib
+    cloudpickle_version: 3.1.1
+    code: null
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pyfunc.model
+    python_model: python_model.pkl
+    python_version: 3.12.11
+    streamable: false
+mlflow_version: 2.19.0
+model_size_bytes: 200320
+model_uuid: d5cf909d9f2344a2b9a0bf6835c9776a
+run_id: fa33281baaef432886aeeee00ff3a071
+utc_time_created: '2025-09-05 08:59:53.912284'

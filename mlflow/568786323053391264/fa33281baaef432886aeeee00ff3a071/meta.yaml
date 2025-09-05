@@ -1,0 +1,15 @@
+artifact_uri: file:///content/Practica/mlflow/568786323053391264/fa33281baaef432886aeeee00ff3a071/artifacts
+end_time: 1757062797814
+entry_point_name: ''
+experiment_id: '568786323053391264'
+lifecycle_stage: active
+run_id: fa33281baaef432886aeeee00ff3a071
+run_name: flawless-bear-804
+run_uuid: fa33281baaef432886aeeee00ff3a071
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1757062793897
+status: 3
+tags: []
+user_id: root
